@@ -1,53 +1,48 @@
-<!-- Encabezado -->
-<h1 align="center">¡Hola👋! Soy Arturo Miranda</h1>
+# 👋 Hola, soy Arturo Miranda
 
-<!-- Subtítulos -->
-<h3 align="center">Un principiante en programación que está aprendiendo cosas nuevas.</h3>
+Dev full-stack solo, basado en Argentina. Construyo productos reales para PyMEs y comunidades locales.
 
-<h4 align="center">Actualmente estoy estudiando backend con java.</h4>
+-----
 
-<!-- Proyectos 
-<h2>👨‍💻 Proyectos</h2>
+## 🚀 Qué estoy construyendo
 
-<ul>
-  <li>
-    <a href="enlace al proyecto">Nombre del proyecto</a> - Descripción corta del proyecto.
-  </li>
-  <li>
-    <a href="enlace al proyecto">Nombre del proyecto</a> - Descripción corta del proyecto.
-  </li>
-</ul>
--->
+**ClasiFormo** — Marketplace de clasificados local para Formosa. Mobile-first, contacto directo por WhatsApp para acortar el funnel de venta.
+`Next.js` · `Supabase` · `Cloudinary` · `Vercel`
 
-<!-- Habilidades -->
-<h2>🚀 Habilidades</h2>
+**Agenda Clorinda** — PWA para centralizar eventos y avisos de la ciudad. Pensada para uso real, instrumentada con GA4.
+`Next.js` · `Supabase` · `GA4` · `Vercel`
 
-<ul>
-  <li>
-    Lenguajes de programación: Java
-  </li>
-  <li>
-    Herramientas: Git, GitHub, Visual Studio Code, Bash.
-  </li>
-</ul>
+**Sistema POS offline-first** — Punto de venta de escritorio para pequeños comercios. Stock, caja, cuenta corriente. Funciona sin internet.
+`Electron` · `React` · `TypeScript` · `SQLite`
 
-<!-- Contacto -->
-<h2>📫 Contacto</h2>
+> Los repos son privados por ahora. Si te interesa ver código o un demo, escribime.
 
-<p>Puedes encontrarme en las siguientes redes sociales:</p>
+-----
 
-<ul>
-<!-- 
-  <li>
-    <a href="enlace a tu cuenta de Twitter">Twitter</a>
-  </li>
- -->
-  <li>
-    <a href="https://www.linkedin.com/in/miracodex/">LinkedIn</a>
-  </li>
-</ul>
+## ⚙️ Cómo trabajo
 
-<!-- Firma -->
-<p align="center">
-  ¡Gracias por visitar mi perfil de GitHub!<br>
-</p>
+AI-native workflow: **Claude Code** en el día a día para refactor, testing y exploración de stacks. El criterio técnico —arquitectura, atomicidad de transacciones, qué se testea y qué no— lo aporto yo.
+
+Lo que me importa:
+
+- Enviar producto que se use, no demos
+- Pensar en el usuario final, no solo en tickets cerrados
+- Conversión y mobile cuando hablamos de web
+
+-----
+
+## 🛠 Stack
+
+**Frontend:** React · Next.js · TypeScript · HTML · CSS
+**Backend / Data:** Supabase · SQLite
+**Desktop:** Electron
+**Tooling:** Git · Vitest · Vercel · Cloudinary · GA4
+
+-----
+
+## 📬 Contacto
+
+¿Querés construir algo juntos? Escribime.
+
+- 📧 **Email:** mirandaarturo45@gmail.com
+- 💬 **WhatsApp:** +5493718529164
