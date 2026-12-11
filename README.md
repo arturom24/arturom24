@@ -1,48 +1,40 @@
-# 👋 Hola, soy Arturo Miranda
+## 👋 Hola, soy Arturo Miranda
 
-Dev full-stack solo, basado en Argentina. Construyo productos reales para PyMEs y comunidades locales.
+Desarrollador full-stack en Clorinda, Formosa. **Head of Technology en Spanish Fluency Club** y freelance para negocios y comunidades. Construyo productos que la gente usa de verdad.
 
------
+---
 
-## 🚀 Qué estoy construyendo
+## 🚀 En qué trabajo
 
-**ClasiFormo** — Marketplace de clasificados local para Formosa. Mobile-first, contacto directo por WhatsApp para acortar el funnel de venta.
-`Next.js` · `Supabase` · `Cloudinary` · `Vercel`
+**[Spanish Fluency Club](https://www.spanish-fluency-club.com)** — Lidero la parte técnica del club: sitio y SEO con más de 80 artículos, test de nivel CEFR, biblioteca de recursos, medición con GA4 y Search Console, y un portal propio de clases privadas.
+`Next.js` · `Tailwind` · `Supabase` · `Vercel`
 
-**Agenda Clorinda** — PWA para centralizar eventos y avisos de la ciudad. Pensada para uso real, instrumentada con GA4.
-`Next.js` · `Supabase` · `GA4` · `Vercel`
+**[ClasiFormo](https://clasiformo.com)** — Marketplace de clasificados y tiendas de Formosa, en producción. Mapa de tiendas con horarios, contacto directo por WhatsApp, pagos con Mercado Pago y seguridad a nivel de base de datos.
+`Next.js` · `Supabase` · `Cloudinary` · `Mercado Pago` · `Vercel`
 
-**Sistema POS offline-first** — Punto de venta de escritorio para pequeños comercios. Stock, caja, cuenta corriente. Funciona sin internet.
+**Simplo Ventas** — Punto de venta de escritorio offline-first para kioscos y almacenes: stock, caja, cuenta corriente, multimoneda ARS/PYG/USD, licencias y backups automáticos.
 `Electron` · `React` · `TypeScript` · `SQLite`
 
-> Los repos son privados por ahora. Si te interesa ver código o un demo, escribime.
+**Agenda Clorinda** — PWA de eventos y avisos de la ciudad con notificaciones push en Android e iOS.
+`Next.js` · `Supabase` · `Web Push`
 
------
+---
 
 ## ⚙️ Cómo trabajo
 
-AI-native workflow: **Claude Code** en el día a día para refactor, testing y exploración de stacks. El criterio técnico —arquitectura, atomicidad de transacciones, qué se testea y qué no— lo aporto yo.
+Workflow AI-native con **Claude Code**. Trabajo por lotes: plan escrito antes del código, rama propia, verificación con scripts, preview y prueba en el celular antes de cada merge. El criterio técnico lo pongo yo: arquitectura, seguridad, qué se testea y qué no.
 
-Lo que me importa:
-
-- Enviar producto que se use, no demos
-- Pensar en el usuario final, no solo en tickets cerrados
-- Conversión y mobile cuando hablamos de web
-
------
+---
 
 ## 🛠 Stack
 
-**Frontend:** React · Next.js · TypeScript · HTML · CSS
-**Backend / Data:** Supabase · SQLite
-**Desktop:** Electron
-**Tooling:** Git · Vitest · Vercel · Cloudinary · GA4
+React · Next.js · TypeScript · Tailwind · Supabase (PostgreSQL, RLS) · SQLite · Electron · Vercel · Cloudinary · Mercado Pago · GA4 · Remotion
 
------
+---
 
 ## 📬 Contacto
 
-¿Querés construir algo juntos? Escribime.
+📧 Email: mirandaarturo45@gmail.com
 
-- 📧 **Email:** mirandaarturo45@gmail.com
-- 💬 **WhatsApp:** +5493718529164
+💬 WhatsApp: +5493718529164
+
